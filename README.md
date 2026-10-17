@@ -25,6 +25,8 @@ delivered by **Tertiary Infotech Academy Pte Ltd** (UEN 201200696W).
 | **Level** | Beginner — no prior problem-solving or AI training required |
 | **Assessment** | Written Assessment (SAQ) + Case Study, both open book |
 | **Delivery** | Physical classroom, synchronous Zoom, or corporate on-site |
+| **Registration** | [View course details and register](https://www.tertiarycourses.com.sg/wsq-generative-ai-for-problem-solving.html) |
+| **Funding** | Up to 70% WSQ course-fee funding for eligible learners; eligibility and terms apply. |
 | **Funding validity** | 18 Aug 2023 – 17 Aug 2027 |
 
 ### Learning Outcomes
